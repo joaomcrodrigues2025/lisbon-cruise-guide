@@ -24,8 +24,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lisbon Cruise Guide - Plan Your Port Day in Lisbon",
-    description: "Complete guide to Lisbon attractions for cruise passengers",
   },
   robots: {
     index: true,
